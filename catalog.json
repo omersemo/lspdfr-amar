@@ -1,0 +1,1061 @@
+{
+  "mods": [
+    {
+      "id": "stop_the_ped",
+      "name": "تعريب stop the ped",
+      "category": "arabic",
+      "desc": "",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/h219qz6osmtdljv/%D8%AA%D8%B9%D8%B1%D9%8A%D8%A8+%D9%85%D9%88%D8%AF+%D8%B4%D8%B1%D8%B7%D8%A9.rar/file",
+      "install_to": "oiv",
+      "image": "https://www.bing.com/images/search?view=detailV2&ccid=6jBzPCtz&id=452067B4B5466D1E5E72F7482DA34F965E0CED59&thid=OIP.6jBzPCtzEeDSs_p4E8SKWgHaEK&mediaurl=https%3a%2f%2fi.ytimg.com%2fvi%2f9yYh6oaDyc8%2fmaxresdefault.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.ea30733c2b7311e0d2b3fa7813c48a5a%3frik%3dWe0MXpZPoy1I9w%26pid%3dImgRaw%26r%3d0&exph=720&expw=1280&q=%d8%aa%d8%b9%d8%b1%d9%8a%d8%a8+stop+the+ped&FORM=IRPRST&ck=BE0E9FEDDCACD6EF5A85BAB1B0D887BC&selectedIndex=57&itb=0"
+    },
+    {
+      "id": "scripthookv",
+      "category": "tools",
+      "name": "Script Hook V",
+      "desc": "الأساس لكل المودات والسكربتات. نزّله من صفحة المطور (لازم يطابق نسخة لعبتك) ثم اضغط 'تثبيت من ملف zip' وسيأخذ الملفات الصحيحة تلقائياً.",
+      "source": "page",
+      "page": "https://www.dev-c.com/gtav/scripthookv/",
+      "detect": [
+        "ScriptHookV.dll",
+        "dinput8.dll"
+      ],
+      "rules": [
+        {
+          "match": "bin/*",
+          "to": "",
+          "flatten": true
+        }
+      ],
+      "icon": "gear"
+    },
+    {
+      "id": "shvdn",
+      "category": "tools",
+      "name": "Script Hook V .NET",
+      "desc": "يشغّل السكربتات المكتوبة بـ .NET (يحتاج .NET Framework 4.8 و Script Hook V). تنزيل وتثبيت تلقائي من GitHub.",
+      "source": "github",
+      "repo": "scripthookvdotnet/scripthookvdotnet",
+      "asset_regex": "ScriptHookVDotNet.*\\.zip$",
+      "page": "https://github.com/scripthookvdotnet/scripthookvdotnet/releases",
+      "detect": [
+        "ScriptHookVDotNet.asi"
+      ],
+      "rules": [
+        {
+          "match": "*.asi",
+          "to": "",
+          "flatten": true
+        },
+        {
+          "match": "*.dll",
+          "to": "",
+          "flatten": true
+        }
+      ],
+      "icon": "code"
+    },
+    {
+      "id": "rph",
+      "category": "tools",
+      "name": "RAGE Plugin Hook",
+      "desc": "ضروري لتشغيل LSPDFR. نزّله من موقعه الرسمي ثم 'تثبيت من ملف zip'.",
+      "source": "page",
+      "page": "https://ragepluginhook.net/",
+      "detect": [
+        "RAGEPluginHook.exe"
+      ],
+      "icon": "bolt",
+      "color": "#2f7bff"
+    },
+    {
+      "id": "lspdfr",
+      "category": "plugins",
+      "name": "LSPD First Response",
+      "desc": "المود الأساسي للشرطة. نزّله من LCPDFR.com (يحتاج حساب) ثم 'تثبيت من ملف zip'.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/g17media/7792-lspd-first-response/",
+      "detect": [
+        "plugins/LSPD First Response.dll"
+      ],
+      "icon": "star",
+      "lcpdfr_id": 7792
+    },
+    {
+      "id": "ragenativeui",
+      "category": "tools",
+      "name": "RAGENativeUI",
+      "desc": "مكتبة واجهات تحتاجها أغلب إضافات LSPDFR. نزّل ملفها ثم 'تثبيت من ملف zip' وسيوضع RAGENativeUI.dll بالمكان الصحيح.",
+      "source": "page",
+      "page": "https://github.com/alexguirre/RAGENativeUI/releases",
+      "detect": [
+        "RAGENativeUI.dll"
+      ],
+      "rules": [
+        {
+          "match": "*ragenativeui.dll",
+          "to": "",
+          "flatten": true
+        }
+      ],
+      "icon": "grid",
+      "needs": [
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "lemonui",
+      "category": "tools",
+      "name": "LemonUI",
+      "desc": "مكتبة واجهات لسكربتات .NET. تنزيل تلقائي من GitHub إذا وُجد ملف مناسب، وإلا تُفتح صفحة الإصدارات.",
+      "source": "github",
+      "repo": "LemonUIbyLemon/LemonUI",
+      "asset_regex": "SHVDN3.*\\.zip$",
+      "page": "https://github.com/LemonUIbyLemon/LemonUI/releases",
+      "detect": [
+        "scripts/LemonUI.SHVDN3.dll"
+      ],
+      "rules": [
+        {
+          "match": "*lemonui.shvdn3.dll",
+          "to": "scripts",
+          "flatten": true
+        }
+      ],
+      "icon": "grid",
+      "color": "#22c55e",
+      "needs": [
+        "Script Hook V .NET"
+      ]
+    },
+    {
+      "id": "browse_lcpdfr",
+      "category": "plugins",
+      "name": "تصفّح إضافات LSPDFR (LCPDFR.com)",
+      "desc": "أكبر مكتبة إضافات وكولآوتات للشرطة. بعد التنزيل اختر 'تثبيت من ملف zip' ثم المجلد plugins/LSPDFR.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/",
+      "icon": "star",
+      "color": "#b91c3c"
+    },
+    {
+      "id": "browse_scripts",
+      "category": "scripts",
+      "name": "تصفّح السكربتات (GTA5-Mods)",
+      "desc": "سكربتات للعبة. بعد التنزيل اختر 'تثبيت من ملف zip' ثم المجلد scripts (أو الرئيسي لملفات .asi).",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts",
+      "icon": "code"
+    },
+    {
+      "id": "browse_tools",
+      "category": "other",
+      "name": "تصفّح الأدوات (GTA5-Mods)",
+      "desc": "أدوات مساعدة للمودات.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/tools",
+      "icon": "gear",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "browse_arabic",
+      "category": "arabic",
+      "name": "البحث عن تعريب / خطوط عربية",
+      "desc": "ابحث عن حزم التعريب. إذا عندك أنت أو مجتمعك حزمة تعريب، أضفها لـ catalog.json برابط مباشر وتنزل بضغطة.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/search?search=arabic",
+      "icon": "globe"
+    },
+    {
+      "id": "browse_graphics",
+      "category": "graphics",
+      "name": "البحث عن مودات جرافيك",
+      "desc": "مودات الجرافيك والتكستشر. انتبه: الثقيلة منها تسبب كراش بنفاد الذاكرة.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/search?search=graphics",
+      "icon": "sun"
+    },
+    {
+      "id": "reshade",
+      "category": "graphics",
+      "name": "ReShade",
+      "desc": "فلاتر ألوان وإضاءة. من الموقع الرسمي. عطّله إذا ظهر كراش DirectX.",
+      "source": "page",
+      "page": "https://reshade.me/",
+      "icon": "sun",
+      "color": "#ec4899"
+    },
+    {
+      "id": "ultimate_backup",
+      "category": "plugins",
+      "name": "Ultimate Backup",
+      "desc": "يتيح طلب وحدات دعم متنوعة (شرطة، إسعاف، إطفاء، نقل سجناء) أثناء الخدمة. يحتاج: LSPDFR، RAGE Plugin Hook، RAGENativeUI. ⚠ لا يعمل مع Policing Redefined. v1.8.7.1 حسب صفحة المطوّر.",
+      "source": "page",
+      "page": "https://bejoijo.com/post/ultimate-backup",
+      "detect": [
+        "plugins/LSPDFR/UltimateBackup.dll"
+      ],
+      "install_to": "plugins/LSPDFR",
+      "icon": "star",
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook",
+        "RAGENativeUI"
+      ]
+    },
+    {
+      "id": "callout_interface",
+      "category": "plugins",
+      "name": "Callout Interface",
+      "desc": "واجهة تعرض نداءات الاستغاثة على شاشة الهاتف وتتكامل مع حزم النداءات. يحتاج: LSPDFR، RAGE Plugin Hook. ⚠ آخر نسخة 1.4.1 (أغسطس 2025). ثبّت آخر نسخة لأن حزم النداءات الحديثة تعتمد عليها.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/37828-callout-interface/",
+      "lcpdfr_id": 37828,
+      "icon": "star",
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "traffic_policer",
+      "category": "plugins",
+      "name": "Traffic Policer 2025",
+      "desc": "أحداث مرورية واعتراض مخالفات وفحص كحول وسرعة وغيرها (نسخة المجتمع المحدّثة). يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، RAGENativeUI، Albo1125.Common. ⚠ نسخة مجتمع من Sparky81 لعمل Albo1125 وليست من المطوّر الأصلي؛ قد تتعارض مع BreathalyzerRAGE وSpeedRadar.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/50956-traffic-policer-2025/",
+      "lcpdfr_id": 50956,
+      "detect": [
+        "plugins/LSPDFR/Traffic Policer.dll"
+      ],
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "RAGENativeUI",
+        "Albo1125.Common"
+      ]
+    },
+    {
+      "id": "police_smart_radio",
+      "category": "plugins",
+      "name": "PoliceSmartRadio 2025",
+      "desc": "راديو شرطة داخل اللعبة لطلب الدعم وفحص اللوحات وزر الطوارئ. يحتاج: Traffic Policer 2025، LSPDFR 0.4.9، RAGENativeUI، Albo1125.Common. ⚠ يظهر خطأ ملفات ناقصة إن لم يكن Traffic Policer 2025 مثبّتاً.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/51096-policesmartradio-2025-realistic-dispatch-plate-checks-panic-buttonmore/",
+      "lcpdfr_id": 51096,
+      "icon": "star",
+      "needs": [
+        "Traffic Policer 2025",
+        "LSPDFR 0.4.9",
+        "RAGENativeUI",
+        "Albo1125.Common"
+      ]
+    },
+    {
+      "id": "arrest_manager",
+      "category": "plugins",
+      "name": "Arrest Manager 2025",
+      "desc": "نقل المعتقلين والطبيب الشرعي ونقاط تسليم السجن وإمساك المشتبه بهم. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، Albo1125.Common. ⚠ قال المطوّر إنه غير متوافق مع Stop The Ped.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/51092-arrest-manager-2025-transport-coroners-jail-dropoffs-more/",
+      "lcpdfr_id": 51092,
+      "detect": [
+        "plugins/LSPDFR/Arrest Manager.dll"
+      ],
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "Albo1125.Common"
+      ]
+    },
+    {
+      "id": "lspdfr_plus",
+      "category": "plugins",
+      "name": "LSPDFR+ 2025",
+      "desc": "يضيف نظام محكمة وواقعية أكثر لمخالفات التوقيف والاعتقال. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، RAGENativeUI، Albo1125.Common. ⚠ انسخ مجلد GTA5 من الأرشيف إلى مجلد اللعبة. نسخة 8.0.2.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/50944-lspdfr-2025-court-system-realism-update/",
+      "lcpdfr_id": 50944,
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "RAGENativeUI",
+        "Albo1125.Common"
+      ]
+    },
+    {
+      "id": "policing_redefined",
+      "category": "plugins",
+      "name": "Policing Redefined",
+      "desc": "بديل حديث لـ Stop The Ped وUltimate Backup مع نظام توقيف ودعم جديد. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، RAGENativeUI، Damage Tracker Framework. ⚠ نسخة تجريبية وغير متوافقة مع Stop The Ped وUltimate Backup وCompulite؛ احذفها قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/52191-policing-redefined/",
+      "lcpdfr_id": 52191,
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "RAGENativeUI",
+        "Damage Tracker Framework"
+      ]
+    },
+    {
+      "id": "damage_tracker_framework",
+      "category": "tools",
+      "name": "Damage Tracker Framework",
+      "desc": "مكتبة تتبّع الضرر تعتمد عليها Policing Redefined وبعض الإضافات. يحتاج: RAGE Plugin Hook. ⚠ لا تفعل شيئاً وحدها؛ يجب أن تعمل عبر RagePluginHook.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/42767-damage-tracker-framework/",
+      "lcpdfr_id": 42767,
+      "detect": [
+        "DamageTrackerLib.dll",
+        "plugins/DamageTrackerFramework.dll"
+      ],
+      "icon": "gear",
+      "needs": [
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "external_police_computer",
+      "category": "plugins",
+      "name": "ExternalPoliceComputer",
+      "desc": "حاسوب شرطة يُفتح في المتصفح لعرض السجلات والمخالفات. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook. ⚠ لا يدعم Stop The Ped؛ يُنصح بـ Policing Redefined. احذف ملفات الإعداد القديمة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/45400-externalpolicecomputer/",
+      "lcpdfr_id": 45400,
+      "repo": "jullevistrunz/ExternalPoliceComputer",
+      "detect": [
+        "EPC/config.json"
+      ],
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "pdcomp",
+      "category": "plugins",
+      "name": "pdComp - Police Computer",
+      "desc": "حاسوب شرطة داخل اللعبة للمخالفات وتقارير الاعتقال والمحاكم. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، Policing Redefined or Stop The Ped. ⚠ قيد التطوير وقد تظهر أخطاء؛ لا تضع RageNativeUI وJson داخل plugins/lspdfr.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/54106-pdcomp-police-computer/",
+      "lcpdfr_id": 54106,
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "Policing Redefined or Stop The Ped"
+      ]
+    },
+    {
+      "id": "grammar_police",
+      "category": "plugins",
+      "name": "GrammarPolice",
+      "desc": "اتصال صوتي بالميكروفون مع المرسل لتنفيذ أوامر الراديو بصوتك. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، Microsoft Speech Platform. ⚠ يحتاج Microsoft Speech Platform وحزمة لغة؛ قد تمنع برامج الصوت الميكروفون.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/28003-grammarpolice/",
+      "lcpdfr_id": 28003,
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "Microsoft Speech Platform"
+      ]
+    },
+    {
+      "id": "lspdfr_expanded",
+      "category": "plugins",
+      "name": "LSPDFR Expanded",
+      "desc": "يضيف الحياة خارج الخدمة وقسم الشرطة والمخزون والهاتف وغيرها. يحتاج: LSPDFR 0.4.9، RAGENativeUI، Bottom Dollar Bounty DLC (mp2024_01)، Money Fonts DLC (mp2025_01). ⚠ يحتاج تفعيل DLC عبر dlclist.xml وOpenIV وإلا تسقط داخل الخريطة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/46108-lspdfr-expanded/",
+      "lcpdfr_id": 46108,
+      "detect": [
+        "plugins/LSPDFR/LSPDFRExpanded.dll"
+      ],
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGENativeUI",
+        "Bottom Dollar Bounty DLC (mp2024_01)",
+        "Money Fonts DLC (mp2025_01)"
+      ]
+    },
+    {
+      "id": "better_ems",
+      "category": "plugins",
+      "name": "Better EMS",
+      "desc": "يحسّن عمل الإسعاف والإطفاء في موقع الحادث ويعالج المصابين. يحتاج: LSPDFR، RAGE Plugin Hook، RAGENativeUI. ⚠ قديم (آخر تحديث 2020) وقد يسبب أعطالاً مع النسخ الحديثة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/11647-better-ems/",
+      "lcpdfr_id": 11647,
+      "icon": "star",
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook",
+        "RAGENativeUI"
+      ]
+    },
+    {
+      "id": "super_events",
+      "category": "plugins",
+      "name": "SuperEvents",
+      "desc": "أحداث عشوائية في الشارع مثل حوادث وملاحقات خارج نداءات الاستغاثة. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook. ⚠ يوصى باستخدامه مع Policing Redefined.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/24437-superevents/",
+      "lcpdfr_id": 24437,
+      "icon": "star",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "deadly_weapons",
+      "category": "plugins",
+      "name": "Deadly Weapons",
+      "desc": "يجعل الأسلحة أكثر فتكاً وواقعية في الإصابات والموت. يحتاج: RAGE Plugin Hook، Damage Tracker Framework. ⚠ استخدم نسخة LSPDFR أو نسخة RPH وليس الاثنتين معاً.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/27453-deadly-weapons/",
+      "lcpdfr_id": 27453,
+      "icon": "star",
+      "needs": [
+        "RAGE Plugin Hook",
+        "Damage Tracker Framework"
+      ]
+    },
+    {
+      "id": "callouts_686",
+      "category": "callouts",
+      "name": "686 Callouts",
+      "desc": "حزمة نداءات متنوعة مع ملاحقات مخصصة وتكامل مع Callout Interface. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، Callout Interface (optional). ⚠ انسخ مجلدات Plugins وlspdfr وملف CalloutInterfaceAPI إلى مجلد اللعبة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/37390-686-callouts/",
+      "lcpdfr_id": 37390,
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "Callout Interface (optional)"
+      ]
+    },
+    {
+      "id": "super_callouts",
+      "category": "callouts",
+      "name": "SuperCallouts",
+      "desc": "حزمة نداءات شهيرة من SuperPyroManiac بسيناريوهات متنوعة. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook. ⚠ بعض النداءات تتعطل بدون Policing Redefined الموصى به.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/23995-supercallouts/",
+      "lcpdfr_id": 23995,
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "ricys_callouts",
+      "category": "callouts",
+      "name": "Ricy's Callouts",
+      "desc": "نداءات غامرة بسيناريوهات فريدة مثل مداهمة المستودعات. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook. ⚠ لا تثبّته مع LSPDFR Expanded لأنه نفس النداءات.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53611-ricys-callouts/",
+      "lcpdfr_id": 53611,
+      "detect": [
+        "plugins/LSPDFR/RicysCallouts.dll"
+      ],
+      "install_to": "plugins/LSPDFR",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "qwaned_callouts",
+      "category": "callouts",
+      "name": "Qwaned Callouts",
+      "desc": "نداءات واقعية بمواقع وحوارات ونتائج متعددة. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، Callout Interface. ⚠ نسخة ألفا وقد تسبب انهياراً بعد التحديثات.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/52623-qwaned-callouts/",
+      "lcpdfr_id": 52623,
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "Callout Interface"
+      ]
+    },
+    {
+      "id": "mccallouts",
+      "category": "callouts",
+      "name": "MCCallouts",
+      "desc": "33 نداءً أطول وأعمق على مستوى الخريطة. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، Enable All Interiors، NAudio. ⚠ يحتاج Enable All Interiors وملف NAudio.dll في مجلد اللعبة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/47079-mccallouts/",
+      "lcpdfr_id": 47079,
+      "detect": [
+        "NAudio.dll"
+      ],
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "Enable All Interiors",
+        "NAudio"
+      ]
+    },
+    {
+      "id": "lpcallouts_remastered",
+      "category": "callouts",
+      "name": "LPCallouts Remastered",
+      "desc": "نداءات حوادث بأسلوب تحقيق في موقع الحادث. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook، RAGENativeUI. ⚠ عدّل LPCallouts.ini لضبط الوحدة والمنطقة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53599-lpcallouts-remastered/",
+      "lcpdfr_id": 53599,
+      "detect": [
+        "plugins/LSPDFR/LPCallouts.ini"
+      ],
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "RAGENativeUI"
+      ]
+    },
+    {
+      "id": "quinns_callouts",
+      "category": "callouts",
+      "name": "Quinn's Callouts",
+      "desc": "حزمة نداءات صغيرة تضاف بملف DLL واحد. يحتاج: LSPDFR، RAGE Plugin Hook. ⚠ أبلغ مستخدم أن أحد النداءات لا يعمل؛ المحتوى مكتوب بمساعدة ذكاء اصطناعي.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/54109-quinns-callouts/",
+      "lcpdfr_id": 54109,
+      "detect": [
+        "plugins/LSPDFR/QuinnsCallouts.dll"
+      ],
+      "install_to": "plugins/LSPDFR",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "mcmuffin_callouts",
+      "category": "callouts",
+      "name": "McMuffin Callouts",
+      "desc": "31 نداءً جديداً بحوارات ونتائج عشوائية. يحتاج: LSPDFR 0.4.9، RAGE Plugin Hook. ⚠ يُنصح بـ NPCI وPolicing Redefined وCallout Interface (اختيارية).",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55919-mcmuffin-callouts/",
+      "lcpdfr_id": 55919,
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "chilllscallouts",
+      "category": "callouts",
+      "name": "ChillLSCallouts Mega Pack",
+      "desc": "حزمة ضخمة من حوالي 70 نداءً متنوعاً. يحتاج: Script Hook V، RAGE Plugin Hook، Enable All Interiors (recommended)، Callout Interface (recommended). ⚠ مشاكل صوت مع Ultimate Backup: احذف مجلد Caller القديم في lspdfr/audio/scanner/ChillLSCallouts audio.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/54569-chilllscallouts-mega-pack/",
+      "lcpdfr_id": 54569,
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "Script Hook V",
+        "RAGE Plugin Hook",
+        "Enable All Interiors (recommended)",
+        "Callout Interface (recommended)"
+      ]
+    },
+    {
+      "id": "fire_callouts",
+      "category": "callouts",
+      "name": "Fire Callouts",
+      "desc": "نداءات إطفاء وإنقاذ: حرائق مبانٍ وغابات وقص السيارات. يحتاج: RAGENativeUI، Open All Interiors، LSPDFR 0.4.7، RAGE Plugin Hook. ⚠ قديم (2020)؛ ضع مجلدي lspdfr وplugins في مجلد اللعبة (حسب تعليق مستخدم). النداءات لا تنتهي تلقائياً، اضغط END.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/26877-fire-callouts-structure-fires-brush-fires-extraction-saw-more/",
+      "lcpdfr_id": 26877,
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "needs": [
+        "RAGENativeUI",
+        "Open All Interiors",
+        "LSPDFR 0.4.7",
+        "RAGE Plugin Hook"
+      ]
+    },
+    {
+      "id": "els",
+      "category": "scripts",
+      "name": "Emergency Lighting System (ELS)",
+      "desc": "نظام إضاءة وصافرات الطوارئ لسيارات الشرطة المجهزة خصيصاً. يحتاج: Script Hook V، AdvancedHookV، ELS-ready vehicle models. ⚠ لا يدعم النسخة Enhanced ولا الأونلاين؛ يعمل مع مركبات ELS فقط، وبناء 3258 يحتاج إصلاح AdvancedHookV.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/13865-emergency-lighting-system/",
+      "lcpdfr_id": 13865,
+      "detect": [
+        "ELS.asi",
+        "ELS.ini"
+      ],
+      "icon": "code",
+      "needs": [
+        "Script Hook V",
+        "AdvancedHookV",
+        "ELS-ready vehicle models"
+      ]
+    },
+    {
+      "id": "dls",
+      "category": "scripts",
+      "name": "Dynamic Lighting System (DLS)",
+      "desc": "تحكم بالإضاءة والصافرات للسيارات غير المجهزة بـ ELS. يحتاج: RAGE Plugin Hook 0.78+، SirenSetting Limit Adjuster (recommended). ⚠ إعدادات DLSv1 لا تعمل مع v2. لا تشغّله مع ELS دون ضبط الملف.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/29261-dynamic-lighting-system/",
+      "lcpdfr_id": 29261,
+      "install_to": "plugins/DLS",
+      "icon": "code",
+      "needs": [
+        "RAGE Plugin Hook 0.78+",
+        "SirenSetting Limit Adjuster (recommended)"
+      ]
+    },
+    {
+      "id": "ssla",
+      "category": "scripts",
+      "name": "SirenSetting Limit Adjuster",
+      "desc": "يرفع حد إعدادات الصافرات لتعمل سيارات الشرطة الإضافية بشكل صحيح. يحتاج: Script Hook V. ⚠ بدونه لا تومض بعض الأضواء في حزم السيارات.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/28560-sirensetting-limit-adjuster/",
+      "lcpdfr_id": 28560,
+      "icon": "code",
+      "needs": [
+        "Script Hook V"
+      ]
+    },
+    {
+      "id": "rebalanced_dispatch",
+      "category": "scripts",
+      "name": "Rebalanced Dispatch Enhanced",
+      "desc": "إعادة توازن لنظام إرسال الشرطة مع ميزات إضافية. يحتاج: Script Hook V، ScriptHookVDotNet nightly، OpenIV. ⚠ يحتاج OpenIV لتثبيت ملف OIV على لعبة نظيفة وقد يسبب انهياراً مع gameconfig.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/misc/9266-rebalanced-dispatch-enhanced/",
+      "lcpdfr_id": 9266,
+      "icon": "code",
+      "needs": [
+        "Script Hook V",
+        "ScriptHookVDotNet nightly",
+        "OpenIV"
+      ]
+    },
+    {
+      "id": "menyoo",
+      "category": "scripts",
+      "name": "Menyoo PC (MenyooSP)",
+      "desc": "قائمة تحكم ومحرر للعب الفردي لاستدعاء الكائنات والشخصيات. يحتاج: Script Hook V، ASI Loader. ⚠ المستودع الأصلي مؤرشف وغير مدعوم منذ فبراير 2025؛ حمّل من إصدارات GitHub الرسمية فقط. للعب الفردي فقط.",
+      "source": "page",
+      "page": "https://github.com/MAFINS/MenyooSP",
+      "detect": [
+        "Menyoo.asi"
+      ],
+      "icon": "code",
+      "needs": [
+        "Script Hook V",
+        "ASI Loader"
+      ]
+    },
+    {
+      "id": "naudio",
+      "category": "tools",
+      "name": "NAudio",
+      "desc": "مكتبة صوت مطلوبة لبعض حزم النداءات مثل MCCallouts. ⚠ أحياناً تتطلب الإضافة ملف NAudio.dll في مجلد اللعبة.",
+      "source": "page",
+      "page": "https://www.nuget.org/packages/NAudio",
+      "repo": "naudio/NAudio",
+      "detect": [
+        "NAudio.dll"
+      ],
+      "icon": "gear"
+    },
+    {
+      "id": "openiv",
+      "category": "tools",
+      "name": "OpenIV",
+      "desc": "أداة تعديل ملفات GTA V وتثبيت حزم OIV ومجلد mods. ⚠ احتفظ بنسخة احتياطية قبل التعديل؛ ثبّت dlcpacks في مجلد mods.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/43441-openiv-link/",
+      "lcpdfr_id": 43441,
+      "icon": "gear"
+    },
+    {
+      "id": "lml",
+      "category": "tools",
+      "name": "Lenny's Mod Loader (LML)",
+      "desc": "أداة لتثبيت ملفات اللعبة والسيارات دون تعديل ملفات RPF يدوياً. ⚠ قد تنبّه برامج مكافحة الفيروسات خطأً. بعض الحزم (مثل EUP Lore) تكسر الشارات عند تثبيتها عبر LML.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/misc/25437-lennys-mod-loader/",
+      "lcpdfr_id": 25437,
+      "icon": "gear"
+    },
+    {
+      "id": "eup_menu",
+      "category": "eup",
+      "name": "EUP Menu",
+      "desc": "قائمة اختيار وتخصيص ملابس EUP للاعب وللشخصيات. يحتاج: RAGE Plugin Hook، RAGENativeUI، EUP Law & Order، EUP Serve & Rescue (recommended). ⚠ افتح كونسول RPH (F4) واكتب LoadPlugin EUPMenu.dll إن لم يُحمَّل. حذف presetoutfits.ini عند الترقية.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/13245-eup-menu/",
+      "lcpdfr_id": 13245,
+      "detect": [
+        "plugins/EUPMenu.dll"
+      ],
+      "install_to": "plugins",
+      "icon": "grid",
+      "color": "#8b5cf6",
+      "needs": [
+        "RAGE Plugin Hook",
+        "RAGENativeUI",
+        "EUP Law & Order",
+        "EUP Serve & Rescue (recommended)"
+      ]
+    },
+    {
+      "id": "eup_law_order",
+      "category": "eup",
+      "name": "EUP - Law & Order",
+      "desc": "حزمة ملابس الشرطة الأساسية لـ GTA V (الإصدار العام 9.3.1). يحتاج: OpenIV، EUP Menu. ⚠ تثبيت OIV عبر OpenIV إلى مجلد mods؛ للعب الفردي فقط وحجمها نحو 1.8 جيجا.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/8151-emergency-uniforms-pack/",
+      "lcpdfr_id": 8151,
+      "detect": [
+        "mods/update/x64/dlcpacks/eup/dlc.rpf"
+      ],
+      "icon": "grid",
+      "color": "#8b5cf6",
+      "kind": "oiv",
+      "needs": [
+        "OpenIV",
+        "EUP Menu"
+      ]
+    },
+    {
+      "id": "eup_serve_rescue",
+      "category": "eup",
+      "name": "EUP - Serve & Rescue",
+      "desc": "ملابس الإطفاء والإسعاف والأمن الخاص كإضافة لـ EUP. يحتاج: EUP Law & Order، OpenIV. ⚠ النسخة العامة 1.5؛ أبلغ مستخدمون عن قائمة F11 فارغة وأخطاء Corrupt Game Data.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/16256-emergency-uniforms-pack-serve-rescue/",
+      "lcpdfr_id": 16256,
+      "icon": "grid",
+      "color": "#8b5cf6",
+      "kind": "oiv",
+      "needs": [
+        "EUP Law & Order",
+        "OpenIV"
+      ]
+    },
+    {
+      "id": "eup_badges",
+      "category": "eup",
+      "name": "EUP Badges",
+      "desc": "شارات EUP وميزة إظهار الشارة. يحتاج: EUP Law & Order، LSPDFR 0.4.2+. ⚠ قد لا تعمل الشارات إن شغّلت LSPDFR بلا إنترنت.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/misc/32225-eup-badges/",
+      "lcpdfr_id": 32225,
+      "icon": "grid",
+      "color": "#8b5cf6",
+      "needs": [
+        "EUP Law & Order",
+        "LSPDFR 0.4.2+"
+      ]
+    },
+    {
+      "id": "eupfr_basic_configs",
+      "category": "eup",
+      "name": "EUPFR Basic Configurations",
+      "desc": "ملفات تضبط ظهور ملابس EUP على اللاعب والشخصيات الاحتياطية. يحتاج: EUP Law & Order، LSPDFR.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/datafile/22400-eupfr-basic-configurations/",
+      "lcpdfr_id": 22400,
+      "icon": "grid",
+      "color": "#8b5cf6",
+      "needs": [
+        "EUP Law & Order",
+        "LSPDFR"
+      ]
+    },
+    {
+      "id": "eup_backup_configs",
+      "category": "eup",
+      "name": "EUP Backup Configurations",
+      "desc": "إعدادات دعم وأقسام ووحدات جاهزة لـ Ultimate Backup مع ملابس EUP. يحتاج: EUP Law & Order، Ultimate Backup، Stop The Ped، RAGENativeUI. ⚠ لا تستخدم Force Duty؛ حمّل خريطة مخصصة واحدة فقط.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/misc/28735-san-andreas-ultimate-backup-eup/",
+      "lcpdfr_id": 28735,
+      "icon": "grid",
+      "color": "#8b5cf6",
+      "needs": [
+        "EUP Law & Order",
+        "Ultimate Backup",
+        "Stop The Ped",
+        "RAGENativeUI"
+      ]
+    },
+    {
+      "id": "sa_law_enforcement_pack",
+      "category": "vehicles",
+      "name": "[ELS] San Andreas Law Enforcement Pack",
+      "desc": "71 سيارة شرطة لثماني جهات في حزمة واحدة. يحتاج: ELS، Pack File Limit Adjuster، Heap Adjuster، gameconfig. ⚠ حزمة ضخمة تسبب انهياراً عند الإقلاع إن لم تُضبط الحدود.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/54424-els-san-andreas-law-enforcement-pack/",
+      "lcpdfr_id": 54424,
+      "icon": "gear",
+      "color": "#06b6d4",
+      "kind": "dlcpack",
+      "needs": [
+        "ELS",
+        "Pack File Limit Adjuster",
+        "Heap Adjuster",
+        "gameconfig"
+      ]
+    },
+    {
+      "id": "ny_police_pack",
+      "category": "vehicles",
+      "name": "[DLS/Add-on] New York Police Pack",
+      "desc": "سيارات شرطة نيويورك (RMP) بنسختين مع ثلج وبدونه. يحتاج: OpenIV، SirenSetting Limit Adjuster، DLS (recommended). ⚠ أضف السطر dlcpacks:/dmnypd/ إلى dlclist.xml عبر OpenIV.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/52973-dlsadd-on-new-york-police-pack/",
+      "lcpdfr_id": 52973,
+      "icon": "gear",
+      "color": "#06b6d4",
+      "kind": "dlcpack",
+      "needs": [
+        "OpenIV",
+        "SirenSetting Limit Adjuster",
+        "DLS (recommended)"
+      ]
+    },
+    {
+      "id": "lspd_megapack",
+      "category": "vehicles",
+      "name": "Los Santos Police Department Mega-pack [ELS]",
+      "desc": "أكثر من 43 مركبة لشرطة لوس سانتوس وهيئة الميناء. يحتاج: ELS، RAGE Plugin Hook، Script Hook V، PackfileLimit Adjuster، HeapAdjuster، gameconfig. ⚠ تستبدل فتحات POLICE وPOLICE2 وPOLICE3 وPOLICE4؛ DLC فقط.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/52952-los-santos-police-department-mega-pack-els/",
+      "lcpdfr_id": 52952,
+      "icon": "gear",
+      "color": "#06b6d4",
+      "kind": "dlcpack",
+      "needs": [
+        "ELS",
+        "RAGE Plugin Hook",
+        "Script Hook V",
+        "PackfileLimit Adjuster",
+        "HeapAdjuster",
+        "gameconfig"
+      ]
+    },
+    {
+      "id": "bcso_crown_vic",
+      "category": "vehicles",
+      "name": "2010 Crown Victoria PI - BCSO Slicktop and Unmarked",
+      "desc": "سيارة كراون فكتوريا لشرطة المقاطعة بنسختين: بدون إضاءة علوية وغير معلّمة. يحتاج: SirenSetting Limit Adjuster، DLS (recommended)، DirectX 11. ⚠ يُنصح بالتثبيت عبر LML؛ التعليمات في readme.pdf.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/54526-2010-ford-crown-victoria-police-interceptor-bcso-slicktop-and-unmarked/",
+      "lcpdfr_id": 54526,
+      "icon": "gear",
+      "color": "#06b6d4",
+      "kind": "dlcpack",
+      "needs": [
+        "SirenSetting Limit Adjuster",
+        "DLS (recommended)",
+        "DirectX 11"
+      ]
+    },
+    {
+      "id": "valor_f250_pack",
+      "category": "vehicles",
+      "name": "[NSD][DLS] Federal Signal Valor F-250 Pack",
+      "desc": "حزمة فورد F-250 مع إضاءة Federal Signal Valor. يحتاج: DLS. ⚠ لا تستخدم AdvancedHookV معها لأنه يعطّل الإضاءة.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/53859-nsddls-federal-signal-valor-2020-2022-ford-f-250-pack/",
+      "lcpdfr_id": 53859,
+      "icon": "gear",
+      "color": "#06b6d4",
+      "kind": "dlcpack",
+      "needs": [
+        "DLS"
+      ]
+    },
+    {
+      "id": "job_driverjobs_v",
+      "category": "jobs",
+      "name": "DriverJobs V",
+      "desc": "وظائف سائق (سائق توصيل/أجرة) داخل اللعبة. اقرأ متطلباته (Script Hook V / .NET) بصفحته قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/driverjobs-v",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "id": "job_uber_driver",
+      "category": "jobs",
+      "name": "Uber Driver (Legacy / Enhanced)",
+      "desc": "سكربت سائق أوبر: تقل ركاب وتكسب مال. اقرأ متطلباته (Script Hook V / .NET) بصفحته قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/uber-driver-enhanced",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "id": "job_jobcenterv",
+      "category": "jobs",
+      "name": "JobCenterV",
+      "desc": "مركز وظائف يجمع وظائف متعددة بالسنغل بلاير. اقرأ متطلباته (Script Hook V / .NET) بصفحته قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/jobcenterv",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "id": "job_trucker",
+      "category": "jobs",
+      "name": "Trucker Job",
+      "desc": "وظيفة سائق شاحنة: نقل بضائع بين المدن. اقرأ متطلباته (Script Hook V / .NET) بصفحته قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/trucker-job",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "id": "job_trucking_pixelv",
+      "category": "jobs",
+      "name": "Trucking Job",
+      "desc": "وظيفة شاحنات بنظام مهام. اقرأ متطلباته (Script Hook V / .NET) بصفحته قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/trucker-job-pixelv",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "id": "job_simmy_haulage",
+      "category": "jobs",
+      "name": "Simmy's Haulage",
+      "desc": "نقل بضائع بالشاحنات (Haulage). اقرأ متطلباته (Script Hook V / .NET) بصفحته قبل التثبيت.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/simmy-s-haulage",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "id": "veh_lapd_els_48316",
+      "category": "vehicles",
+      "name": "ELS LAPD (Los Angeles Police Department) Pack",
+      "desc": "حزمة سيارات شرطة. نزّلها من صفحتها ثم اسحبها لصفحة OIV والسيارات ليحدد البرنامج نوعها ويركّبها. غالباً تحتاج ELS.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/48316-els-lapd-los-angeles-police-department-pack/",
+      "lcpdfr_id": 48316,
+      "kind": "dlcpack",
+      "icon": "gear",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "veh_lapd_pack_28539",
+      "category": "vehicles",
+      "name": "L.A.P.D Pack (ELS)",
+      "desc": "حزمة سيارات شرطة. نزّلها من صفحتها ثم اسحبها لصفحة OIV والسيارات ليحدد البرنامج نوعها ويركّبها. غالباً تحتاج ELS.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/28539-l-a-p-d-pack-els/",
+      "lcpdfr_id": 28539,
+      "kind": "dlcpack",
+      "icon": "gear",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "veh_lspd_els_16839",
+      "category": "vehicles",
+      "name": "ELS LSPD Vehicle Pack",
+      "desc": "حزمة سيارات شرطة. نزّلها من صفحتها ثم اسحبها لصفحة OIV والسيارات ليحدد البرنامج نوعها ويركّبها. غالباً تحتاج ELS.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/16839-els-lspd-vehicle-pack/",
+      "lcpdfr_id": 16839,
+      "kind": "dlcpack",
+      "icon": "gear",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "veh_sa_law_54424",
+      "category": "vehicles",
+      "name": "[ELS] San Andreas Law Enforcement Pack",
+      "desc": "حزمة سيارات شرطة. نزّلها من صفحتها ثم اسحبها لصفحة OIV والسيارات ليحدد البرنامج نوعها ويركّبها. غالباً تحتاج ELS.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/54424-els-san-andreas-law-enforcement-pack/",
+      "lcpdfr_id": 54424,
+      "kind": "dlcpack",
+      "icon": "gear",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "veh_lspd_mega_31838",
+      "category": "vehicles",
+      "name": "[ELS] Los Santos PD Mega-Pack (LAPD)",
+      "desc": "حزمة سيارات شرطة. نزّلها من صفحتها ثم اسحبها لصفحة OIV والسيارات ليحدد البرنامج نوعها ويركّبها. غالباً تحتاج ELS.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/31838-els-los-santos-pd-mega-pack-lapd/",
+      "lcpdfr_id": 31838,
+      "kind": "dlcpack",
+      "icon": "gear",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "veh_paleto_22936",
+      "category": "vehicles",
+      "name": "[ELS] Paleto Bay Police Department Pack",
+      "desc": "حزمة سيارات شرطة. نزّلها من صفحتها ثم اسحبها لصفحة OIV والسيارات ليحدد البرنامج نوعها ويركّبها. غالباً تحتاج ELS.",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/22936-els-paleto-bay-police-department-pack/",
+      "lcpdfr_id": 22936,
+      "kind": "dlcpack",
+      "icon": "gear",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "clo_michael_cop",
+      "category": "clothing",
+      "name": "Michael Beta Cop Outfit DLC (Add-On / Wardrobe)",
+      "desc": "زي شرطي لشخصية مايكل (حزمة Add-On). حمّله ثم اسحبه لصفحة OIV والسيارات.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/sv/player/michael-beta-cop-outfit-dlc-add-on-wardrobe",
+      "kind": "dlcpack",
+      "icon": "grid",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "clo_browse",
+      "category": "clothing",
+      "name": "تصفّح ملابس Add-On (GTA5-Mods)",
+      "desc": "قسم الملابس والشخصيات الأكثر تنزيلاً بوسم add-on clothing.",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/player/tags/add-on+clothing/most-downloaded",
+      "icon": "grid",
+      "color": "#8b5cf6"
+    }
+  ]
+}
