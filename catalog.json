@@ -1,16 +1,6 @@
 {
   "mods": [
     {
-      "id": "stop_the_ped",
-      "name": "تعريب stop the ped",
-      "category": "arabic",
-      "desc": "",
-      "source": "page",
-      "page": "https://www.mediafire.com/file/h219qz6osmtdljv/%D8%AA%D8%B9%D8%B1%D9%8A%D8%A8+%D9%85%D9%88%D8%AF+%D8%B4%D8%B1%D8%B7%D8%A9.rar/file",
-      "install_to": "oiv",
-      "image": "https://www.bing.com/images/search?view=detailV2&ccid=6jBzPCtz&id=452067B4B5466D1E5E72F7482DA34F965E0CED59&thid=OIP.6jBzPCtzEeDSs_p4E8SKWgHaEK&mediaurl=https%3a%2f%2fi.ytimg.com%2fvi%2f9yYh6oaDyc8%2fmaxresdefault.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.ea30733c2b7311e0d2b3fa7813c48a5a%3frik%3dWe0MXpZPoy1I9w%26pid%3dImgRaw%26r%3d0&exph=720&expw=1280&q=%d8%aa%d8%b9%d8%b1%d9%8a%d8%a8+stop+the+ped&FORM=IRPRST&ck=BE0E9FEDDCACD6EF5A85BAB1B0D887BC&selectedIndex=57&itb=0"
-    },
-    {
       "id": "scripthookv",
       "category": "tools",
       "name": "Script Hook V",
@@ -159,15 +149,6 @@
       "color": "#0ea5e9"
     },
     {
-      "id": "browse_arabic",
-      "category": "arabic",
-      "name": "البحث عن تعريب / خطوط عربية",
-      "desc": "ابحث عن حزم التعريب. إذا عندك أنت أو مجتمعك حزمة تعريب، أضفها لـ catalog.json برابط مباشر وتنزل بضغطة.",
-      "source": "page",
-      "page": "https://www.gta5-mods.com/search?search=arabic",
-      "icon": "globe"
-    },
-    {
       "id": "browse_graphics",
       "category": "graphics",
       "name": "البحث عن مودات جرافيك",
@@ -187,6 +168,27 @@
       "color": "#ec4899"
     },
     {
+      "id": "stop_the_ped",
+      "category": "plugins",
+      "name": "Stop The Ped",
+      "desc": "يضيف إيقاف الأشخاص وتفتيشهم ومسدس الإيقاف والاستجواب والمخالفات أثناء الدورية. يحتاج: LSPDFR، RAGE Plugin Hook. ⚠ لا يعمل مع Policing Redefined؛ احذفه عند تثبيته. v4.9.5.4 حسب صفحة المطوّر.",
+      "source": "page",
+      "page": "https://www.bejoijo.com/post/stop-the-ped",
+      "lcpdfr_id": 18481,
+      "detect": [
+        "plugins/LSPDFR/StopThePed.dll"
+      ],
+      "install_to": "plugins/LSPDFR",
+      "icon": "star",
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "also": [
+        "realism"
+      ]
+    },
+    {
       "id": "ultimate_backup",
       "category": "plugins",
       "name": "Ultimate Backup",
@@ -202,6 +204,9 @@
         "LSPDFR",
         "RAGE Plugin Hook",
         "RAGENativeUI"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -235,6 +240,9 @@
         "RAGE Plugin Hook",
         "RAGENativeUI",
         "Albo1125.Common"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -251,6 +259,9 @@
         "LSPDFR 0.4.9",
         "RAGENativeUI",
         "Albo1125.Common"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -269,6 +280,9 @@
         "LSPDFR 0.4.9",
         "RAGE Plugin Hook",
         "Albo1125.Common"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -285,6 +299,9 @@
         "RAGE Plugin Hook",
         "RAGENativeUI",
         "Albo1125.Common"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -301,6 +318,9 @@
         "RAGE Plugin Hook",
         "RAGENativeUI",
         "Damage Tracker Framework"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -336,6 +356,9 @@
       "needs": [
         "LSPDFR 0.4.9",
         "RAGE Plugin Hook"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -351,6 +374,9 @@
         "LSPDFR 0.4.9",
         "RAGE Plugin Hook",
         "Policing Redefined or Stop The Ped"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -366,6 +392,9 @@
         "LSPDFR 0.4.9",
         "RAGE Plugin Hook",
         "Microsoft Speech Platform"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -385,6 +414,9 @@
         "RAGENativeUI",
         "Bottom Dollar Bounty DLC (mp2024_01)",
         "Money Fonts DLC (mp2025_01)"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -400,6 +432,9 @@
         "LSPDFR",
         "RAGE Plugin Hook",
         "RAGENativeUI"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -414,6 +449,9 @@
       "needs": [
         "LSPDFR 0.4.9",
         "RAGE Plugin Hook"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -428,6 +466,9 @@
       "needs": [
         "RAGE Plugin Hook",
         "Damage Tracker Framework"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -663,6 +704,9 @@
         "Script Hook V",
         "ScriptHookVDotNet nightly",
         "OpenIV"
+      ],
+      "also": [
+        "realism"
       ]
     },
     {
@@ -1056,6 +1100,401 @@
       "page": "https://www.gta5-mods.com/player/tags/add-on+clothing/most-downloaded",
       "icon": "grid",
       "color": "#8b5cf6"
+    },
+    {
+      "id": "unitedcallouts",
+      "category": "callouts",
+      "name": "UnitedCallouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "github",
+      "repo": "sEbi3/UnitedCallouts",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/20730-unitedcallouts",
+      "lcpdfr_id": 20730,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "حزمة بلاغات واقعية مفتوحة المصدر: 25 بلاغاً بسيناريوهات ومواقع ونهايات متنوعة. يحتاج LSPDFR 0.4.9 وRPH. بلاغ الكلاب (K9) يحتاج إضافة دعم/كلاب مثل Ultimate Backup. تتركّب بمجلدي plugins\\LSPDFR وlspdfr\\audio\\scanner."
+    },
+    {
+      "id": "mycallouts",
+      "category": "callouts",
+      "name": "MyCallouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/40160-mycallouts/",
+      "lcpdfr_id": 40160,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook",
+        "Callout Interface",
+        "Policing Redefined",
+        "Ultimate Backup"
+      ],
+      "desc": "14 بلاغاً مليئاً بالأكشن مع «وضع صعب» (Hardcore) لبلاغات أقوى. من الإصدار 1.8.0 يعتمد على Policing Redefined بدل Stop The Ped. يحتاج أيضاً Callout Interface وUltimate Backup."
+    },
+    {
+      "id": "story_callouts",
+      "category": "callouts",
+      "name": "Story Callouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/54210-story-callouts/",
+      "lcpdfr_id": 54210,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "أعد مهام القصة (Story Mode) من منظور الشرطة: 27 بلاغاً مستوحى من مهامها. ملف CalloutInterfaceAPI.dll مرفق بالحزمة. ينصح بإضافة InteriorsV (اختياري). الإصدار الحالي 0.1.5 تجريبي."
+    },
+    {
+      "id": "la_callouts",
+      "category": "callouts",
+      "name": "LA_Callouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53942-la_callouts/",
+      "lcpdfr_id": 53942,
+      "needs": [
+        "LSPDFR 0.4.9",
+        "RAGE Plugin Hook",
+        "OpenAllInteriors",
+        "Policing Redefined or Stop The Ped"
+      ],
+      "desc": "14 بلاغاً متنوعاً داخل لوس سانتوس مع حوارات مخصصة. يحتاج OpenAllInteriors، وPolicing Redefined أو Stop The Ped."
+    },
+    {
+      "id": "simucallout",
+      "category": "callouts",
+      "name": "SimuCallout",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/50583-simucallout/",
+      "lcpdfr_id": 50583,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "بلاغات غامرة ومتنوعة تتزايد مع التحديثات (سطو بنك، احتجاجات، كلب محبوس بسيارة وغيرها)، مع قائمة داخل اللعبة بزر F7. يدعم Legacy وEnhanced."
+    },
+    {
+      "id": "code3_callouts",
+      "category": "callouts",
+      "name": "Code 3 Callouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55522-code-3-callouts/",
+      "lcpdfr_id": 55522,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "install_to": "plugins/LSPDFR",
+      "detect": [
+        "plugins/LSPDFR/Code3Callouts.dll"
+      ],
+      "desc": "20 سيناريو طوارئ، من البلاغات الصغيرة حتى المواقف التكتيكية الحرجة. تُنسخ الملفات Code3Callouts.dll وCode3Callouts.ini إلى plugins\\LSPDFR."
+    },
+    {
+      "id": "everyday_callouts",
+      "category": "callouts",
+      "name": "Everyday Callouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/55253-everyday-callouts/",
+      "lcpdfr_id": 55253,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook",
+        "Ultimate Backup",
+        "Stop The Ped"
+      ],
+      "desc": "بلاغات واقعية للعمل اليومي: دعم عند إيقاف المرور (3 سيناريوهات) وحوادث مرورية (2). حالياً 5 بلاغات، والمزيد قيد التطوير. يحتاج Ultimate Backup وStop The Ped."
+    },
+    {
+      "id": "owls_callouts",
+      "category": "callouts",
+      "name": "Owls Callouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/files/file/54431-owls-callouts/",
+      "lcpdfr_id": 54431,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "حزمة بلاغات واقعية لدوريات يومية، وردود فعل المشتبه بهم تتحدد بالاحتمالات (كل مرة تختلف). الإصدار 2.0.0 فيه 40 بلاغاً حسب سجل التغييرات، ويدعم التكامل مع Stop The Ped."
+    },
+    {
+      "id": "ger_raid_callouts",
+      "category": "callouts",
+      "name": "[GER] Raid Callouts",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53389-ger-raid-callouts/",
+      "lcpdfr_id": 53389,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "3 بلاغات بنظام حوار وأصوات مخصصة وتصاعد متدرّج للأحداث (شواء غير قانوني، نشاط مشبوه بموقف السيارات، تبادل نار بين عصابات). الإصدار 0.0.1 مبكر."
+    },
+    {
+      "id": "jbcallout",
+      "category": "callouts",
+      "name": "JBCallout",
+      "icon": "bolt",
+      "color": "#f59e0b",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/scripts/jbcallout-dynamic-callout-pack-for-lspdfr",
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "حزمة بلاغات ديناميكية بذكاء اصطناعي يتجاوب مع تصرفاتك لحظياً. فيها حالياً 3 بلاغات (سطو متجر، عراك شارع، سائق غاضب)، والمزيد قيد التطوير."
+    },
+    {
+      "id": "realistic_holster",
+      "category": "realism",
+      "name": "Realistic Holster",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53510-realistic-holster/",
+      "lcpdfr_id": 53510,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "يجعل حمل السلاح بالجراب واقعياً (سحب وإعادة السلاح للجراب بشكل طبيعي) أثناء الخدمة."
+    },
+    {
+      "id": "immersive_effects",
+      "category": "realism",
+      "name": "Immersive Effects",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/39799-immersive-effects/",
+      "lcpdfr_id": 39799,
+      "desc": "يضيف مؤثرات غامرة وواقعية للعبة لتحسين الإحساس بالأجواء."
+    },
+    {
+      "id": "keep_right",
+      "category": "realism",
+      "name": "Keep Right",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55899-keep-right/",
+      "lcpdfr_id": 55899,
+      "desc": "يجعل السيارات التي تسير على الجهة اليسرى تغيّر مسارها لليمين، لحركة مرور أكثر واقعية."
+    },
+    {
+      "id": "smart_pursuit",
+      "category": "realism",
+      "name": "LSPDFR Smart Pursuit (Beta)",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55956-lspdfr-smart-pursuit-beta-11/",
+      "lcpdfr_id": 55956,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "تطوير شامل لذكاء المطاردات في LSPDFR ويعمل مع Policing Redefined. نسخة تجريبية 1.1."
+    },
+    {
+      "id": "safer_chases",
+      "category": "realism",
+      "name": "Safer Chases Redux",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55648-safer-chases-redux-smarter-pursuits-for-lspdfr/",
+      "lcpdfr_id": 55648,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "يحسّن المطاردات في LSPDFR لتكون أذكى وأكثر أماناً."
+    },
+    {
+      "id": "clearance",
+      "category": "realism",
+      "name": "Clearance",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55894-clearance/",
+      "lcpdfr_id": 55894,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "يجعل السيارات المدنية تتصرف بشكل طبيعي أكثر لما تنظّم الشرطة حركة المرور."
+    },
+    {
+      "id": "cryptic_evidence",
+      "category": "realism",
+      "name": "Cryptic Evidence",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55594-cryptic-evidence/",
+      "lcpdfr_id": 55594,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook",
+        "Policing Redefined"
+      ],
+      "desc": "فحص مخدرات على مرحلتين بشكل عملي داخل Policing Redefined."
+    },
+    {
+      "id": "apex_mdt_lite",
+      "category": "realism",
+      "name": "APEX MDT LITE",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55904-apex-mdt-lite/",
+      "lcpdfr_id": 55904,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook"
+      ],
+      "desc": "جهاز بيانات محمول (MDT) عصري لـ LSPDFR."
+    },
+    {
+      "id": "dutystash",
+      "category": "realism",
+      "name": "DutyStash Advanced Inventory System",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/55962-dutystash-advanced-inventory-system/",
+      "lcpdfr_id": 55962,
+      "needs": [
+        "LSPDFR",
+        "RAGE Plugin Hook",
+        "EUP (موصى به)"
+      ],
+      "desc": "نظام مخزون/حقيبة متقدم للشرطي (الخوذة والقفازات وحقيبة المعدات تستخدم ملابس EUP). النسخة 1.0.0 وتدعم Legacy."
+    },
+    {
+      "id": "ambient_detective",
+      "category": "realism",
+      "name": "Ambient Detective Mode - Revamped",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53190-ambient-detective-mode-revamped/",
+      "lcpdfr_id": 53190,
+      "desc": "العب كمحقق وحلّ الجرائم بنمط تحقيق محيطي."
+    },
+    {
+      "id": "ags_fuel",
+      "category": "realism",
+      "name": "A.G.S. (نظام وقود وعدّادات)",
+      "icon": "star",
+      "source": "page",
+      "page": "https://www.lcpdfr.com/downloads/gta5mods/scripts/53220-ags/",
+      "lcpdfr_id": 53220,
+      "desc": "نظام عدّادات دقيق مع نظام وقود يعتمد الفيزياء، لقيادة أكثر واقعية."
+    },
+    {
+      "id": "gameconfig_pnw",
+      "category": "tools",
+      "name": "GameConfig (آخر إصدار - pnwparksfan)",
+      "icon": "gear",
+      "source": "page",
+      "page": "https://github.com/pnwparksfan/gameconfig/releases",
+      "desc": "ملف gameconfig.xml المعدّل لزيادة حدود اللعبة لحزم السيارات/الملابس. آخر إصدار بصفحته: v3899 (تحديث Kortz Center Heist، 21 يوليو 2026). الإصدار 3899 يحتاج gameconfig.xml معدّل + Heap Limit Adjuster + Packfile Limit Adjuster. (إصدار 3788 كان يعمل بملف 3751). يُركَّب عبر OpenIV داخل mods\\update\\update.rpf\\common\\data."
+    },
+    {
+      "id": "packfile_limit_adjuster",
+      "category": "tools",
+      "name": "Packfile Limit Adjuster",
+      "icon": "gear",
+      "source": "page",
+      "page": "https://www.gta5-mods.com/es/tools/packfile-limit-adjuster",
+      "desc": "يرفع حد الحزم المضافة (DLC Packs). مطلوب مع GameConfig عند تثبيت سيارات وملابس Add-On كثيرة (يمنع خطأ ERR_FIL_PACK)."
+    },
+    {
+      "id": "mvga",
+      "category": "graphics",
+      "name": "Make Visuals Great Again v2.65",
+      "icon": "sun",
+      "color": "#ec4899",
+      "source": "page",
+      "page": "https://sharemods.com/13uu6gmohlbt/Make_Visuals_Great_Again_-_v2.65.zip.html",
+      "desc": "مود جرافيك (رابط أضافه المطوّر عمّار). موقع التنزيل ينتظر ضغطك على زر التنزيل؛ بعد ما ينزل الملف البرنامج يلتقطه ويحلّله ويرشدك لطريقة تركيبه (ملفات عادية أو OIV عبر OpenIV). انتبه: مودات الجرافيك الثقيلة تسبب كراش بنفاد الذاكرة."
+    },
+    {
+      "id": "ar_grammarpolice",
+      "category": "arabic",
+      "name": "تعريب GrammarPolice 1.8.3.1 (راديو عربي + خلفية علم سوريا)",
+      "icon": "globe",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/nzm3xvhgsonelk3/GrammarPolice-1.8.3.1-Radio-Arabic-Syrian-Flag-Background-Clear.rar/file",
+      "needs": [
+        "GrammarPolice"
+      ],
+      "desc": "نسخة معرّبة من GrammarPolice 1.8.3.1: راديو الشرطة بالعربي وخلفية بعلم سوريا. بعد التنزيل (rar) البرنامج يفك الضغط ويعرض لك الملفات قبل التركيب."
+    },
+    {
+      "id": "ar_ten21",
+      "category": "arabic",
+      "name": "تعريب Ten21 v0.1.1 (عمّار)",
+      "icon": "globe",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/hcmhd7uzak55swt/Ten21-0.1.1amar.rar/file",
+      "desc": "تعريب إضافة Ten21 بالإصدار 0.1.1 بتعديل عمّار. يتركّب حسب هيكل الأرشيف."
+    },
+    {
+      "id": "ar_pdcomp",
+      "category": "arabic",
+      "name": "تعريب pdComp v0.4.2 (عمّار)",
+      "icon": "globe",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/2d2wf5miansiypz/pdComp-v0.4.2+amar.rar/file",
+      "needs": [
+        "pdComp - Police Computer"
+      ],
+      "desc": "تعريب حاسوب الشرطة pdComp بالإصدار 0.4.2. ثبّت pdComp أولاً ثم هذا التعريب فوقه."
+    },
+    {
+      "id": "ar_policing_redefined",
+      "category": "arabic",
+      "name": "تعريب Policing Redefined (عمّار)",
+      "icon": "globe",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/54i3ujyzfcgn6ii/PolicingRedefined_Arabic_AMAR.rar/file",
+      "needs": [
+        "Policing Redefined"
+      ],
+      "desc": "واجهة ورسائل Policing Redefined بالعربي. ثبّت الإضافة الأصلية أولاً ثم هذا التعريب."
+    },
+    {
+      "id": "ar_menu_mod",
+      "category": "arabic",
+      "name": "تعريب مود المنيو",
+      "icon": "globe",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/jyov6k6chfy62qi/%D8%AA%D8%B9%D8%B1%D9%8A%D8%A8_%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88.rar/file",
+      "desc": "تعريب قائمة (منيو) المود إلى العربية."
+    },
+    {
+      "id": "ar_police_game_stp",
+      "category": "arabic",
+      "name": "تعريب مود الشرطة (تعريب اللعبة + Stop The Ped)",
+      "icon": "globe",
+      "source": "page",
+      "page": "https://www.mediafire.com/file/h219qz6osmtdljv/%D8%AA%D8%B9%D8%B1%D9%8A%D8%A8+%D9%85%D9%88%D8%AF+%D8%B4%D8%B1%D8%B7%D8%A9.rar/file",
+      "needs": [
+        "Stop The Ped"
+      ],
+      "desc": "تعريب نصوص اللعبة وإضافة Stop The Ped للعربي. يُنصح بأخذ نسخة احتياطية (البرنامج ياخدها تلقائياً قبل الاستبدال)."
     }
   ]
 }
