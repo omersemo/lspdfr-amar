@@ -47,6 +47,31 @@
       "icon": "code"
     },
     {
+      "id": "shvdn_nightly",
+      "category": "tools",
+      "name": "Script Hook V .NET (Nightly)",
+      "desc": "النسخة التجريبية الأحدث (Nightly) من ScriptHookVDotNet: تدعم آخر تحديثات اللعبة قبل النسخة الرسمية. استخدمها إذا النسخة العادية ما اشتغلت بعد تحديث اللعبة. لا تثبّت النسختين معاً: النسخة الجديدة تستبدل ملفات القديمة.",
+      "source": "github",
+      "repo": "scripthookvdotnet/scripthookvdotnet-nightly",
+      "asset_regex": "ScriptHookVDotNet.*\\.zip$|.*\\.zip$",
+      "page": "https://github.com/scripthookvdotnet/scripthookvdotnet-nightly/releases",
+      "detect": [
+        "ScriptHookVDotNet.asi"
+      ],
+      "rules": [
+        {
+          "match": "*.asi",
+          "to": "",
+          "flatten": true
+        },
+        {
+          "match": "*.dll",
+          "to": "",
+          "flatten": true
+        }
+      ]
+    },
+    {
       "id": "rph",
       "category": "tools",
       "name": "RAGE Plugin Hook",
@@ -1496,5 +1521,10 @@
       ],
       "desc": "تعريب نصوص اللعبة وإضافة Stop The Ped للعربي. يُنصح بأخذ نسخة احتياطية (البرنامج ياخدها تلقائياً قبل الاستبدال)."
     }
-  ]
+  ],
+  "app": {
+    "version": "v9.1",
+    "url": "https://github.com/omersemo/lspdfr-amar/releases/latest/download/LSPDFR_Amar.exe",
+    "notes": "تحديث"
+  }
 }
